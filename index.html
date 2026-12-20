@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FarCo Food</title>
+<meta name="description" content="FarCo Food: nutrisi bersih, alami, dan bersumber lokal untuk Indonesia. Dessert dan makanan beku otentik.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+
+<header class="site-header" id="home">
+  <div class="wrap">
+    <a class="brand" href="#home"><img src="logo.png" alt="FarCo Food" width="68" height="44"></a>
+    <nav class="nav" aria-label="Menu">
+      <a href="#about" data-t="navAbout"></a>
+      <a href="#products" data-t="navProducts"></a>
+      <a href="#contact" data-t="navContact"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Halaman utama: rata tengah, tanpa kartu -->
+  <section class="band hero">
+    <div class="wrap">
+      <h1 data-t="heroTitle"></h1>
+      <p class="lede" data-t="heroLede"></p>
+      <div class="actions">
+        <a class="btn btn-solid" href="#products" data-t="heroProducts"></a>
+        <a class="btn btn-line" href="#" data-wa target="_blank" rel="noopener" data-t="heroOrder"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band about" id="about">
+    <div class="wrap">
+      <div>
+        <span class="label" data-t="aboutLabel"></span>
+        <h2 data-t="aboutTitle"></h2>
+      </div>
+      <div>
+        <p class="body" data-t="aboutBody"></p>
+        <ul class="pillars">
+          <li data-t="pillarClean"></li>
+          <li data-t="pillarNatural"></li>
+          <li data-t="pillarLocal"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="products">
+    <div class="wrap">
+      <div class="products-head">
+        <span class="label" data-t="productsLabel"></span>
+        <h2 data-t="productsTitle"></h2>
+        <p data-t="productsText"></p>
+      </div>
+
+      <div class="range" id="desserts">
+        <div class="range-title">
+          <h3 data-t="dessertsTitle"></h3>
+          <p data-t="dessertsText"></p>
+        </div>
+        <div class="cards" data-list="desserts"></div>
+      </div>
+
+      <div class="range" id="frozen">
+        <div class="range-title">
+          <h3><span data-t="frozenTitle"></span> <span class="stamp" data-t="frozenStamp"></span></h3>
+          <p data-t="frozenText"></p>
+        </div>
+        <div class="cards" data-list="frozen"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band contact" id="contact">
+    <div class="wrap">
+      <div class="contact-info">
+        <span class="label" data-t="contactLabel"></span>
+        <h2 data-t="contactTitle"></h2>
+        <p class="sub" data-t="contactText"></p>
+
+        <dl class="details">
+          <div data-biz-row><dt data-t="addressLabel"></dt><dd data-biz="address"></dd></div>
+          <div data-biz-row><dt data-t="whatsappLabel"></dt><dd data-biz="whatsappDisplay"></dd></div>
+          <div data-biz-row hidden><dt data-t="emailLabel"></dt><dd><a data-biz="email" href="#"></a></dd></div>
+          <div data-biz-row hidden><dt data-t="hoursLabel"></dt><dd data-biz="hours"></dd></div>
+        </dl>
+
+        <div class="actions">
+          <a class="btn btn-rose" href="#" data-wa target="_blank" rel="noopener" data-t="chatWa"></a>
+          <a class="btn btn-ghost" href="#" data-map-link target="_blank" rel="noopener" data-t="openMap"></a>
+        </div>
+
+        <p class="follow-label" data-t="followLabel"></p>
+        <ul class="socials">
+          <li><a href="https://www.instagram.com/farcofood/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@farco.food?lang=en" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61598043171075" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.threads.com/@farcofood" target="_blank" rel="noopener">Threads</a></li>
+          <li><a href="https://www.youtube.com/channel/UCe8qU4v5XhpAL6pmapWMVnQ" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+
+      <!-- Peta dimuat hanya setelah tombol ditekan (tanpa pelacakan Google sebelum itu) -->
+      <div class="map">
+        <div class="map-gate">
+          <p data-t="mapNote"></p>
+          <button type="button" class="btn btn-rose" data-show-map data-t="showMap"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <img src="logo.png" alt="FarCo Food" width="85" height="55">
+      <p data-t="footerBio"></p>
+      <a class="up" href="#home" data-t="backTop"></a>
+    </div>
+
+    <dl class="biz" hidden>
+      <div data-biz-row hidden><dt data-t="bizLegalName"></dt><dd data-biz="legalName"></dd></div>
+      <div data-biz-row hidden><dt data-t="bizNib"></dt><dd data-biz="nib"></dd></div>
+      <div data-biz-row hidden><dt data-t="bizIzin"></dt><dd data-biz="izinEdar"></dd></div>
+      <div data-biz-row hidden><dt data-t="bizHalal"></dt><dd data-biz="halal"></dd></div>
+    </dl>
+
+    <nav class="legal-links" aria-label="Legal">
+      <a href="legal.html#privacy" data-t="legalPrivacy"></a>
+      <a href="legal.html#terms" data-t="legalTerms"></a>
+      <a href="legal.html#refund" data-t="legalRefund"></a>
+      <a href="legal.html#cookies" data-t="legalCookies"></a>
+    </nav>
+    <small>&copy; 2026 FarCo Food</small>
+  </div>
+</footer>
+
+<script src="text.js" defer></script>
+<script src="business.js" defer></script>
+<script src="products.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
